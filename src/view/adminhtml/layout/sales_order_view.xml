@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="left">
+            <block class="Guzco\Radar\Block\Adminhtml\Order\View\Radar"
+                   name="guzco_radar_order_view"
+                   template="Guzco_Radar::order/view/radar.phtml"
+                   before="-"/>
+        </referenceContainer>
+    </body>
+</page>

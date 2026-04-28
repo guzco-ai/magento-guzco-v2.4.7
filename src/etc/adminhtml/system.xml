@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="guzco_radar" translate="label" sortOrder="900" showInDefault="1">
+            <label>Guzco Radar</label>
+            <tab>general</tab>
+            <resource>Guzco_Radar::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1">
+                <label>Configuration</label>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="webhook_url" translate="label" type="text" sortOrder="20" showInDefault="1">
+                    <label>Webhook URL</label>
+                    <comment>Your Guzco Radar endpoint. Must use HTTPS (e.g. https://platform.guzco.ai/webhooks/magento/v2.4.7/your-token)</comment>
+                </field>
+                <field id="webhook_secret" translate="label" type="obscure" sortOrder="30" showInDefault="1">
+                    <label>Webhook Secret</label>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                    <comment>Shared secret for HMAC signature verification</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
